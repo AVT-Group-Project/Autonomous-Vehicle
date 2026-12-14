@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>avt_mapping</name>
+  <version>0.1.0</version>
+  <description>Builds the 2D occupancy map of the campus route with slam_toolbox.</description>
+  <maintainer email="avt@example.com">AVT Subteam 3 (Mapping)</maintainer>
+  <license>Apache-2.0</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>slam_toolbox</exec_depend>
+  <exec_depend>nav2_map_server</exec_depend>
+  <exec_depend>avt_gazebo</exec_depend>
+  <exec_depend>avt_navigation</exec_depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>

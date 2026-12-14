@@ -1,0 +1,552 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osm version='0.6' generator='avt placeholder'>
+  <node id='1' lat='0.000000000' lon='0.000000000'/>
+  <node id='2' lat='0.000000000' lon='0.000089832'/>
+  <node id='3' lat='0.000000000' lon='0.000179663'/>
+  <node id='4' lat='0.000000000' lon='0.000269495'/>
+  <node id='5' lat='0.000000000' lon='0.000359326'/>
+  <node id='6' lat='0.000000000' lon='0.000449158'/>
+  <node id='7' lat='0.000000000' lon='0.000538989'/>
+  <node id='8' lat='0.000000000' lon='0.000628821'/>
+  <node id='9' lat='0.000000000' lon='0.000718652'/>
+  <node id='10' lat='0.000000000' lon='0.000808484'/>
+  <node id='11' lat='0.000000000' lon='0.000898315'/>
+  <node id='12' lat='0.000000000' lon='0.000988147'/>
+  <node id='13' lat='0.000000000' lon='0.001077978'/>
+  <node id='14' lat='0.000000000' lon='0.001167810'/>
+  <node id='15' lat='0.000000000' lon='0.001257641'/>
+  <node id='16' lat='0.000000000' lon='0.001347473'/>
+  <node id='17' lat='0.000000000' lon='0.001437304'/>
+  <node id='18' lat='0.000000000' lon='0.001527136'/>
+  <node id='19' lat='0.000000000' lon='0.001616968'/>
+  <node id='20' lat='0.000000000' lon='0.001616968'/>
+  <node id='21' lat='0.000089832' lon='0.001616968'/>
+  <node id='22' lat='0.000179663' lon='0.001616968'/>
+  <node id='23' lat='0.000269495' lon='0.001616968'/>
+  <node id='24' lat='0.000359326' lon='0.001616968'/>
+  <node id='25' lat='0.000449158' lon='0.001616968'/>
+  <node id='26' lat='0.000538989' lon='0.001616968'/>
+  <node id='27' lat='0.000628821' lon='0.001616968'/>
+  <node id='28' lat='0.000718652' lon='0.001616968'/>
+  <node id='29' lat='0.000808484' lon='0.001616968'/>
+  <node id='30' lat='0.000898315' lon='0.001616968'/>
+  <node id='31' lat='0.000988147' lon='0.001616968'/>
+  <node id='32' lat='0.000988147' lon='0.001616968'/>
+  <node id='33' lat='0.000988147' lon='0.001527136'/>
+  <node id='34' lat='0.000988147' lon='0.001437304'/>
+  <node id='35' lat='0.000988147' lon='0.001347473'/>
+  <node id='36' lat='0.000988147' lon='0.001257641'/>
+  <node id='37' lat='0.000988147' lon='0.001167810'/>
+  <node id='38' lat='0.000988147' lon='0.001077978'/>
+  <node id='39' lat='0.000988147' lon='0.000988147'/>
+  <node id='40' lat='0.000988147' lon='0.000898315'/>
+  <node id='41' lat='0.000988147' lon='0.000808484'/>
+  <node id='42' lat='0.000988147' lon='0.000718652'/>
+  <node id='43' lat='0.000988147' lon='0.000628821'/>
+  <node id='44' lat='0.000988147' lon='0.000538989'/>
+  <node id='45' lat='0.000988147' lon='0.000449158'/>
+  <node id='46' lat='0.000988147' lon='0.000359326'/>
+  <node id='47' lat='0.000988147' lon='0.000269495'/>
+  <node id='48' lat='0.000988147' lon='0.000179663'/>
+  <node id='49' lat='0.000988147' lon='0.000089832'/>
+  <node id='50' lat='0.000988147' lon='0.000000000'/>
+  <node id='51' lat='0.000988147' lon='0.000000000'/>
+  <node id='52' lat='0.000898315' lon='0.000000000'/>
+  <node id='53' lat='0.000808484' lon='0.000000000'/>
+  <node id='54' lat='0.000718652' lon='0.000000000'/>
+  <node id='55' lat='0.000628821' lon='0.000000000'/>
+  <node id='56' lat='0.000538989' lon='0.000000000'/>
+  <node id='57' lat='0.000449158' lon='0.000000000'/>
+  <node id='58' lat='0.000359326' lon='0.000000000'/>
+  <node id='59' lat='0.000269495' lon='0.000000000'/>
+  <node id='60' lat='0.000179663' lon='0.000000000'/>
+  <node id='61' lat='0.000089832' lon='0.000000000'/>
+  <node id='62' lat='0.000000000' lon='0.000000000'/>
+  <node id='63' lat='0.000000000' lon='0.000808484'/>
+  <node id='64' lat='0.000089832' lon='0.000808484'/>
+  <node id='65' lat='0.000179663' lon='0.000808484'/>
+  <node id='66' lat='0.000269495' lon='0.000808484'/>
+  <node id='67' lat='0.000359326' lon='0.000808484'/>
+  <node id='68' lat='0.000449158' lon='0.000808484'/>
+  <node id='69' lat='0.000538989' lon='0.000808484'/>
+  <node id='70' lat='0.000628821' lon='0.000808484'/>
+  <node id='71' lat='0.000718652' lon='0.000808484'/>
+  <node id='72' lat='0.000808484' lon='0.000808484'/>
+  <node id='73' lat='0.000898315' lon='0.000808484'/>
+  <node id='74' lat='0.000988147' lon='0.000808484'/>
+  <node id='75' lat='0.000116781' lon='0.000089832'/>
+  <node id='76' lat='0.000116781' lon='0.000359326'/>
+  <node id='77' lat='0.000278478' lon='0.000359326'/>
+  <node id='78' lat='0.000278478' lon='0.000089832'/>
+  <node id='79' lat='0.000116781' lon='0.000449158'/>
+  <node id='80' lat='0.000116781' lon='0.000718652'/>
+  <node id='81' lat='0.000278478' lon='0.000718652'/>
+  <node id='82' lat='0.000278478' lon='0.000449158'/>
+  <node id='83' lat='0.000709669' lon='0.000089832'/>
+  <node id='84' lat='0.000709669' lon='0.000359326'/>
+  <node id='85' lat='0.000871366' lon='0.000359326'/>
+  <node id='86' lat='0.000871366' lon='0.000089832'/>
+  <node id='87' lat='0.000709669' lon='0.000449158'/>
+  <node id='88' lat='0.000709669' lon='0.000718652'/>
+  <node id='89' lat='0.000871366' lon='0.000718652'/>
+  <node id='90' lat='0.000871366' lon='0.000449158'/>
+  <node id='91' lat='0.000116781' lon='0.000898315'/>
+  <node id='92' lat='0.000116781' lon='0.001167810'/>
+  <node id='93' lat='0.000278478' lon='0.001167810'/>
+  <node id='94' lat='0.000278478' lon='0.000898315'/>
+  <node id='95' lat='0.000116781' lon='0.001257641'/>
+  <node id='96' lat='0.000116781' lon='0.001527136'/>
+  <node id='97' lat='0.000278478' lon='0.001527136'/>
+  <node id='98' lat='0.000278478' lon='0.001257641'/>
+  <node id='99' lat='0.000709669' lon='0.000898315'/>
+  <node id='100' lat='0.000709669' lon='0.001167810'/>
+  <node id='101' lat='0.000871366' lon='0.001167810'/>
+  <node id='102' lat='0.000871366' lon='0.000898315'/>
+  <node id='103' lat='0.000709669' lon='0.001257641'/>
+  <node id='104' lat='0.000709669' lon='0.001527136'/>
+  <node id='105' lat='0.000871366' lon='0.001527136'/>
+  <node id='106' lat='0.000871366' lon='0.001257641'/>
+  <node id='107' lat='0.000404242' lon='0.000224579'/>
+  <node id='108' lat='0.000404242' lon='0.000583905'/>
+  <node id='109' lat='0.000583905' lon='0.000583905'/>
+  <node id='110' lat='0.000583905' lon='0.000224579'/>
+  <node id='111' lat='0.000404242' lon='0.001033063'/>
+  <node id='112' lat='0.000404242' lon='0.001392389'/>
+  <node id='113' lat='0.000583905' lon='0.001392389'/>
+  <node id='114' lat='0.000583905' lon='0.001033063'/>
+  <node id='115' lat='-0.000242545' lon='0.000134747'/>
+  <node id='116' lat='-0.000242545' lon='0.000583905'/>
+  <node id='117' lat='-0.000116781' lon='0.000583905'/>
+  <node id='118' lat='-0.000116781' lon='0.000134747'/>
+  <node id='119' lat='-0.000242545' lon='0.000943231'/>
+  <node id='120' lat='-0.000242545' lon='0.001392389'/>
+  <node id='121' lat='-0.000116781' lon='0.001392389'/>
+  <node id='122' lat='-0.000116781' lon='0.000943231'/>
+  <node id='123' lat='0.000089832' lon='0.001733748'/>
+  <node id='124' lat='0.000089832' lon='0.001859513'/>
+  <node id='125' lat='0.000449158' lon='0.001859513'/>
+  <node id='126' lat='0.000449158' lon='0.001733748'/>
+  <node id='127' lat='0.000628821' lon='0.001733748'/>
+  <node id='128' lat='0.000628821' lon='0.001859513'/>
+  <node id='129' lat='0.000898315' lon='0.001859513'/>
+  <node id='130' lat='0.000898315' lon='0.001733748'/>
+  <node id='131' lat='0.001104928' lon='0.000269495'/>
+  <node id='132' lat='0.001104928' lon='0.000808484'/>
+  <node id='133' lat='0.001230692' lon='0.000808484'/>
+  <node id='134' lat='0.001230692' lon='0.000269495'/>
+  <node id='135' lat='0.001104928' lon='0.001033063'/>
+  <node id='136' lat='0.001104928' lon='0.001482220'/>
+  <node id='137' lat='0.001230692' lon='0.001482220'/>
+  <node id='138' lat='0.001230692' lon='0.001033063'/>
+  <node id='139' lat='0.000224579' lon='-0.000242545'/>
+  <node id='140' lat='0.000224579' lon='-0.000116781'/>
+  <node id='141' lat='0.000763568' lon='-0.000116781'/>
+  <node id='142' lat='0.000763568' lon='-0.000242545'/>
+  <node id='143' lat='0.000399592' lon='0.001563069'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='144' lat='-0.000053899' lon='0.001299113'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='145' lat='0.000053899' lon='0.000934912'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='146' lat='0.000078599' lon='0.000754585'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='147' lat='0.000107668' lon='0.000053899'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='148' lat='0.000053899' lon='0.000135186'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='149' lat='0.000896024' lon='0.000754585'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='150' lat='0.000563336' lon='0.000754585'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='151' lat='0.000921901' lon='-0.000053899'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='152' lat='-0.000053899' lon='0.000487189'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='153' lat='0.000934248' lon='0.000916779'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='154' lat='0.000137492' lon='0.000754585'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='155' lat='0.000379446' lon='0.000754585'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='156' lat='0.000551896' lon='0.000754585'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='157' lat='0.000490852' lon='0.000754585'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='158' lat='0.000743112' lon='0.000862383'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='159' lat='0.000369731' lon='0.000053899'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='160' lat='0.000934248' lon='0.001112375'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='161' lat='0.000934248' lon='0.000922139'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='162' lat='0.000831065' lon='0.000862383'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='163' lat='0.000591953' lon='0.000053899'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='164' lat='-0.000053899' lon='0.000826707'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='165' lat='0.001042046' lon='0.000277017'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='166' lat='0.000080136' lon='0.000053899'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='167' lat='0.000053899' lon='0.000564329'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='168' lat='0.000565844' lon='0.001670866'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='169' lat='0.000799472' lon='-0.000053899'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='170' lat='0.000671079' lon='0.001670866'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='171' lat='-0.000053899' lon='0.001161495'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='172' lat='0.000300572' lon='0.001670866'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='173' lat='0.000065184' lon='0.000053899'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='174' lat='0.000195876' lon='0.000053899'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='175' lat='0.000053899' lon='0.000134947'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='176' lat='0.000708199' lon='0.001563069'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='177' lat='0.000868506' lon='0.000053899'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='178' lat='0.000194365' lon='-0.000053899'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='179' lat='0.000838473' lon='0.000053899'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='180' lat='0.000679483' lon='0.000053899'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='181' lat='0.000905260' lon='0.001670866'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='182' lat='0.000934248' lon='0.000314024'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='183' lat='0.000934248' lon='0.000063338'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='184' lat='0.000280945' lon='0.000754585'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='185' lat='-0.000053899' lon='0.000684704'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='186' lat='0.000901098' lon='0.001670866'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='187' lat='0.000455126' lon='0.000754585'>
+    <tag k='natural' v='tree'/>
+  </node>
+  <node id='188' lat='0.000000000' lon='0.000000000'>
+    <tag k='name' v='Main Gate'/>
+    <tag k='avt:route' v='start'/>
+  </node>
+  <node id='189' lat='0.000988147' lon='0.001572052'>
+    <tag k='name' v='Library entrance'/>
+    <tag k='avt:route' v='end'/>
+  </node>
+  <way id='1'>
+    <nd ref='62'/>
+    <nd ref='2'/>
+    <nd ref='3'/>
+    <nd ref='4'/>
+    <nd ref='5'/>
+    <nd ref='6'/>
+    <nd ref='7'/>
+    <nd ref='8'/>
+    <nd ref='9'/>
+    <nd ref='10'/>
+    <nd ref='11'/>
+    <nd ref='12'/>
+    <nd ref='13'/>
+    <nd ref='14'/>
+    <nd ref='15'/>
+    <nd ref='16'/>
+    <nd ref='17'/>
+    <nd ref='18'/>
+    <nd ref='19'/>
+    <tag k='highway' v='service'/>
+    <tag k='name' v='South Road'/>
+  </way>
+  <way id='2'>
+    <nd ref='19'/>
+    <nd ref='21'/>
+    <nd ref='22'/>
+    <nd ref='23'/>
+    <nd ref='24'/>
+    <nd ref='25'/>
+    <nd ref='26'/>
+    <nd ref='27'/>
+    <nd ref='28'/>
+    <nd ref='29'/>
+    <nd ref='30'/>
+    <nd ref='31'/>
+    <tag k='highway' v='service'/>
+    <tag k='name' v='East Road'/>
+  </way>
+  <way id='3'>
+    <nd ref='31'/>
+    <nd ref='33'/>
+    <nd ref='34'/>
+    <nd ref='35'/>
+    <nd ref='36'/>
+    <nd ref='37'/>
+    <nd ref='38'/>
+    <nd ref='39'/>
+    <nd ref='40'/>
+    <nd ref='41'/>
+    <nd ref='42'/>
+    <nd ref='43'/>
+    <nd ref='44'/>
+    <nd ref='45'/>
+    <nd ref='46'/>
+    <nd ref='47'/>
+    <nd ref='48'/>
+    <nd ref='49'/>
+    <nd ref='50'/>
+    <tag k='highway' v='service'/>
+    <tag k='name' v='North Road'/>
+  </way>
+  <way id='4'>
+    <nd ref='50'/>
+    <nd ref='52'/>
+    <nd ref='53'/>
+    <nd ref='54'/>
+    <nd ref='55'/>
+    <nd ref='56'/>
+    <nd ref='57'/>
+    <nd ref='58'/>
+    <nd ref='59'/>
+    <nd ref='60'/>
+    <nd ref='61'/>
+    <nd ref='62'/>
+    <tag k='highway' v='service'/>
+    <tag k='name' v='West Road'/>
+  </way>
+  <way id='5'>
+    <nd ref='10'/>
+    <nd ref='64'/>
+    <nd ref='65'/>
+    <nd ref='66'/>
+    <nd ref='67'/>
+    <nd ref='68'/>
+    <nd ref='69'/>
+    <nd ref='70'/>
+    <nd ref='71'/>
+    <nd ref='72'/>
+    <nd ref='73'/>
+    <nd ref='41'/>
+    <tag k='highway' v='service'/>
+    <tag k='name' v='Central Avenue'/>
+  </way>
+  <way id='6'>
+    <nd ref='75'/>
+    <nd ref='76'/>
+    <nd ref='77'/>
+    <nd ref='78'/>
+    <nd ref='75'/>
+    <tag k='building' v='university'/>
+    <tag k='name' v='Admin Block'/>
+    <tag k='building:levels' v='3'/>
+  </way>
+  <way id='7'>
+    <nd ref='79'/>
+    <nd ref='80'/>
+    <nd ref='81'/>
+    <nd ref='82'/>
+    <nd ref='79'/>
+    <tag k='building' v='university'/>
+    <tag k='name' v='Lecture Hall A'/>
+    <tag k='building:levels' v='2'/>
+  </way>
+  <way id='8'>
+    <nd ref='83'/>
+    <nd ref='84'/>
+    <nd ref='85'/>
+    <nd ref='86'/>
+    <nd ref='83'/>
+    <tag k='building' v='university'/>
+    <tag k='name' v='Hostel 1'/>
+    <tag k='building:levels' v='4'/>
+  </way>
+  <way id='9'>
+    <nd ref='87'/>
+    <nd ref='88'/>
+    <nd ref='89'/>
+    <nd ref='90'/>
+    <nd ref='87'/>
+    <tag k='building' v='university'/>
+    <tag k='name' v='Hostel 2'/>
+    <tag k='building:levels' v='4'/>
+  </way>
+  <way id='10'>
+    <nd ref='91'/>
+    <nd ref='92'/>
+    <nd ref='93'/>
+    <nd ref='94'/>
+    <nd ref='91'/>
+    <tag k='building' v='university'/>
+    <tag k='name' v='Workshop'/>
+    <tag k='building:levels' v='1'/>
+  </way>
+  <way id='11'>
+    <nd ref='95'/>
+    <nd ref='96'/>
+    <nd ref='97'/>
+    <nd ref='98'/>
+    <nd ref='95'/>
+    <tag k='building' v='university'/>
+    <tag k='name' v='Lecture Hall B'/>
+    <tag k='building:levels' v='2'/>
+  </way>
+  <way id='12'>
+    <nd ref='99'/>
+    <nd ref='100'/>
+    <nd ref='101'/>
+    <nd ref='102'/>
+    <nd ref='99'/>
+    <tag k='building' v='university'/>
+    <tag k='name' v='Canteen'/>
+    <tag k='building:levels' v='1'/>
+  </way>
+  <way id='13'>
+    <nd ref='103'/>
+    <nd ref='104'/>
+    <nd ref='105'/>
+    <nd ref='106'/>
+    <nd ref='103'/>
+    <tag k='building' v='university'/>
+    <tag k='name' v='Library'/>
+    <tag k='building:levels' v='3'/>
+  </way>
+  <way id='14'>
+    <nd ref='107'/>
+    <nd ref='108'/>
+    <nd ref='109'/>
+    <nd ref='110'/>
+    <nd ref='107'/>
+    <tag k='building' v='university'/>
+    <tag k='name' v='Main Building'/>
+    <tag k='building:levels' v='4'/>
+  </way>
+  <way id='15'>
+    <nd ref='111'/>
+    <nd ref='112'/>
+    <nd ref='113'/>
+    <nd ref='114'/>
+    <nd ref='111'/>
+    <tag k='building' v='university'/>
+    <tag k='name' v='Engineering Block'/>
+    <tag k='building:levels' v='3'/>
+  </way>
+  <way id='16'>
+    <nd ref='115'/>
+    <nd ref='116'/>
+    <nd ref='117'/>
+    <nd ref='118'/>
+    <nd ref='115'/>
+    <tag k='building' v='university'/>
+    <tag k='name' v='Sports Complex'/>
+    <tag k='building:levels' v='2'/>
+  </way>
+  <way id='17'>
+    <nd ref='119'/>
+    <nd ref='120'/>
+    <nd ref='121'/>
+    <nd ref='122'/>
+    <nd ref='119'/>
+    <tag k='building' v='university'/>
+    <tag k='name' v='Auditorium'/>
+    <tag k='building:levels' v='2'/>
+  </way>
+  <way id='18'>
+    <nd ref='123'/>
+    <nd ref='124'/>
+    <nd ref='125'/>
+    <nd ref='126'/>
+    <nd ref='123'/>
+    <tag k='building' v='university'/>
+    <tag k='name' v='Labs East'/>
+    <tag k='building:levels' v='2'/>
+  </way>
+  <way id='19'>
+    <nd ref='127'/>
+    <nd ref='128'/>
+    <nd ref='129'/>
+    <nd ref='130'/>
+    <nd ref='127'/>
+    <tag k='building' v='university'/>
+    <tag k='name' v='Research Centre'/>
+    <tag k='building:levels' v='3'/>
+  </way>
+  <way id='20'>
+    <nd ref='131'/>
+    <nd ref='132'/>
+    <nd ref='133'/>
+    <nd ref='134'/>
+    <nd ref='131'/>
+    <tag k='building' v='university'/>
+    <tag k='name' v='Staff Quarters'/>
+    <tag k='building:levels' v='2'/>
+  </way>
+  <way id='21'>
+    <nd ref='135'/>
+    <nd ref='136'/>
+    <nd ref='137'/>
+    <nd ref='138'/>
+    <nd ref='135'/>
+    <tag k='building' v='university'/>
+    <tag k='name' v='Medical Centre'/>
+    <tag k='building:levels' v='1'/>
+  </way>
+  <way id='22'>
+    <nd ref='139'/>
+    <nd ref='140'/>
+    <nd ref='141'/>
+    <nd ref='142'/>
+    <nd ref='139'/>
+    <tag k='building' v='university'/>
+    <tag k='name' v='Parking Shed'/>
+    <tag k='building:levels' v='1'/>
+  </way>
+</osm>

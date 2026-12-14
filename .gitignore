@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ROS 2 / colcon
+build/
+install/
+log/
+# rosbags are big, share them outside git (Drive link in the group)
+recordings/
